@@ -244,9 +244,66 @@
                placeholder="Enter 10 digit number"
                maxlength="10" required>
 
-        <label>Mobile Model</label>
-        <input type="text" id="mobileModel"
-               placeholder="Example: Samsung M51" required>
+        <label>Customer Address</label>
+        <textarea
+            id="customerAddress"
+            name="customerAddress"
+            placeholder="Enter your full address, street, area, city and pincode"
+            rows="3"
+            required></textarea>
+
+        <!-- MOBILE BRAND -->
+<label for="mobileBrand">Select Mobile Brand</label>
+
+<select id="mobileBrand" required>
+    <option value="">Choose Mobile Brand</option>
+    <option value="Samsung">Samsung</option>
+    <option value="Apple">Apple</option>
+    <option value="Vivo">Vivo</option>
+    <option value="Oppo">Oppo</option>
+    <option value="Realme">Realme</option>
+    <option value="Redmi">Redmi</option>
+    <option value="Xiaomi">Xiaomi</option>
+    <option value="POCO">POCO</option>
+    <option value="OnePlus">OnePlus</option>
+    <option value="Motorola">Motorola</option>
+    <option value="Nokia">Nokia</option>
+    <option value="iQOO">iQOO</option>
+    <option value="Infinix">Infinix</option>
+    <option value="Tecno">Tecno</option>
+    <option value="Nothing">Nothing</option>
+    <option value="Lava">Lava</option>
+    <option value="Other">Other Brand</option>
+</select>
+
+<!-- MOBILE MODEL -->
+<label for="mobileModel">Select Mobile Model</label>
+
+<select id="mobileModel" required disabled>
+    <option value="">First Select Mobile Brand</option>
+</select>
+
+<!-- MANUAL MODEL ENTRY -->
+<div id="manualModelBox" style="display:none;">
+
+    <label for="manualModel">Enter Mobile Model</label>
+
+    <input type="text"
+           id="manualModel"
+           placeholder="Enter your mobile model">
+
+</div>
+
+<!-- MANUAL BRAND ENTRY -->
+<div id="manualBrandBox" style="display:none;">
+
+    <label for="manualBrand">Enter Brand Name</label>
+
+    <input type="text"
+           id="manualBrand"
+           placeholder="Enter mobile brand name">
+
+</div>
 
         <label>Select Service</label>
         <select id="service" required>
